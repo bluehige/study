@@ -1,0 +1,8 @@
+interface:
+  display_name: "Game UI/UX Director"
+  short_description: "게임 UI·UX 설계·감사·검증"
+  brand_color: "#6B4EFF"
+  default_prompt: "Use $game-ui-ux-director to define the player decision, audit the interface, and produce an evidence-backed UI/UX plan."
+
+policy:
+  allow_implicit_invocation: true

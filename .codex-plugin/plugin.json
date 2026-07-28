@@ -1,0 +1,37 @@
+{
+  "name": "game-ui-ux-rules",
+  "version": "1.0.0",
+  "description": "Reusable game UI/UX design, audit, evidence, and project-skill generation workflows.",
+  "author": {
+    "name": "bluehige",
+    "url": "https://github.com/bluehige"
+  },
+  "homepage": "https://github.com/bluehige/study",
+  "repository": "https://github.com/bluehige/study",
+  "license": "MIT",
+  "keywords": [
+    "game-ui",
+    "game-ux",
+    "accessibility",
+    "usability",
+    "interaction-design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Game UI/UX Rules",
+    "shortDescription": "게임 UI·UX 설계·감사·프로젝트 스킬 생성",
+    "longDescription": "플레이어 의사결정, 정보 계층, 입력, 접근성, 시각 체계와 실제 증거를 기준으로 게임 UI·UX를 설계하고 검수합니다.",
+    "developerName": "bluehige",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/bluehige/study",
+    "defaultPrompt": [
+      "Use Game UI/UX Rules to audit this game's current interface before proposing a redesign.",
+      "Use Game UI/UX Rules to create a project-specific UI/UX skill for this game repository."
+    ],
+    "brandColor": "#6B4EFF"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "target": {
+    "game": "Example Game",
+    "screen": "S00_EXAMPLE",
+    "source_sha": "unknown",
+    "build_hash": "unknown"
+  },
+  "evidence_level": "E1",
+  "hygiene_blockers": [],
+  "dimensions": {
+    "player_intent": 3,
+    "hierarchy_readability": 3,
+    "affordance_mapping": 3,
+    "feedback_state_visibility": 3,
+    "cognitive_physical_load": 3,
+    "error_prevention_recovery": 3,
+    "accessibility_input_responsiveness": 3,
+    "visual_identity_immersion": 3
+  },
+  "user_test": {
+    "accepted": false
+  },
+  "notes": []
+}
