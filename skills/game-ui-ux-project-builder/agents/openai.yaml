@@ -1,0 +1,8 @@
+interface:
+  display_name: "Game UI/UX Project Skill Builder"
+  short_description: "게임 저장소용 UI·UX 전용 스킬 생성"
+  brand_color: "#6B4EFF"
+  default_prompt: "Use $game-ui-ux-project-builder to generate a repository-scoped UI/UX skill for the current game without duplicating the universal core."
+
+policy:
+  allow_implicit_invocation: true

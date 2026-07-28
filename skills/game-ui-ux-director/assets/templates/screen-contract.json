@@ -1,0 +1,41 @@
+{
+  "screen_id": "S00_EXAMPLE",
+  "player_question": "What must the player understand or decide now?",
+  "primary_decision": "The dominant decision supported by this screen",
+  "primary_action": "The action that commits or advances that decision",
+  "intentional_challenge": [
+    "A challenge the game deliberately preserves"
+  ],
+  "forbidden_friction": [
+    "A UI-created obstacle that must not occur"
+  ],
+  "information": {
+    "persistent": [],
+    "contextual": [],
+    "on_demand": [],
+    "record": []
+  },
+  "inputs": [
+    "mouse_keyboard"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "selected",
+    "disabled",
+    "error",
+    "success"
+  ],
+  "success_feedback": [
+    "input_received",
+    "state_changed",
+    "game_result"
+  ],
+  "evidence_plan": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ]
+}

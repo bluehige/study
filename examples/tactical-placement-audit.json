@@ -1,0 +1,26 @@
+{
+  "target": {
+    "game": "Example Tactical Defense",
+    "screen": "S03_PLACEMENT",
+    "source_sha": "example",
+    "build_hash": "example"
+  },
+  "evidence_level": "E3",
+  "hygiene_blockers": [],
+  "dimensions": {
+    "player_intent": 3.5,
+    "hierarchy_readability": 3.25,
+    "affordance_mapping": 3.0,
+    "feedback_state_visibility": 3.25,
+    "cognitive_physical_load": 3.0,
+    "error_prevention_recovery": 3.5,
+    "accessibility_input_responsiveness": 3.0,
+    "visual_identity_immersion": 3.25
+  },
+  "user_test": {
+    "accepted": false
+  },
+  "notes": [
+    "구조적 검증만 완료. 실제 사용자 E4는 미수행."
+  ]
+}

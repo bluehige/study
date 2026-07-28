@@ -1,0 +1,19 @@
+{
+  "project": {
+    "name": "Example Game",
+    "engine": "Godot 4.x",
+    "genre_packs": [],
+    "platform_packs": [],
+    "pattern_packs": [],
+    "core_version": "1.0.0"
+  },
+  "game_loop": [],
+  "emotional_goals": [],
+  "supported_inputs": [],
+  "supported_viewports": [],
+  "screen_ids": [],
+  "design_system_sources": [],
+  "runtime_sources": [],
+  "validation_commands": [],
+  "repository_rules": []
+}
